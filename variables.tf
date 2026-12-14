@@ -22,7 +22,7 @@ variable "location" {
 
 variable "name" {
   type        = string
-  description = "The name of this resource."
+  description = "The name of the virtual network created by this module."
 }
 
 variable "parent_id" {
