@@ -1,5 +1,5 @@
 output "name" {
-  description = "Resource name."
+  description = "The name of the virtual network managed by this module."
   value       = azapi_resource.this.name
 }
 
@@ -9,6 +9,6 @@ output "requested_address_space" {
 }
 
 output "resource_id" {
-  description = "Resource ID."
+  description = "The resource ID of the virtual network managed by this module."
   value       = azapi_resource.this.id
 }
